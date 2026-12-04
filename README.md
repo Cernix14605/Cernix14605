@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Boniface Ngacha 👋
 
-<!--
-**Cernix14605/Cernix14605** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer based in Nairobi, Kenya, building full-stack web applications, edtech platforms, and business management systems.
 
-Here are some ideas to get you started:
+#### 🚀 Featured Projects
+- **[Rhetella](https://rhetella.com)** — Language learning and curriculum platform
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Core Stack
+- **Frontend:** React, Vite, JavaScript / TypeScript, Tailwind CSS
+- **Backend & Data:** Python, Node.js, SQL, Cloud Compute
+- **Tools:** Git, GitHub, REST APIs
+
+#### 📫 Connect
+- **GitHub:** [@Cernix14605](https://github.com/Cernix14605)
