@@ -1,4 +1,4 @@
-### Hi, I'm Boniface Ngacha 👋
+### Hi, I'm Bonface Ngacha 👋
 
 Software Developer based in Nairobi, Kenya, building full-stack web applications, edtech platforms, and business management systems.
 
